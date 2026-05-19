@@ -1,0 +1,42 @@
+{
+  "name": "SakhiLink — Handcrafted by Rural Women",
+  "short_name": "SakhiLink",
+  "description": "Ethical artisan commerce platform by PANS Foundation",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF8F0",
+  "theme_color": "#6B2D2D",
+  "categories": ["shopping", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icons/icon-72x72.png",
+      "sizes": "72x72",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Shop",
+      "url": "/marketplace",
+      "description": "Browse handcrafted products"
+    },
+    {
+      "name": "Track Order",
+      "url": "/track",
+      "description": "Track your order"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap");
+
+:root {
+  --color-beige: #f5f0e8;
+  --color-beige-light: #faf7f2;
+  --color-terracotta: #c17a5b;
+  --color-maroon: #6b2d2d;
+  --color-cream: #fff8f0;
+  --color-gold: #d4a853;
+  --color-charcoal: #3d2b1f;
+  --color-warm-gray: #8b7355;
+  --color-leaf-green: #4a6741;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: "Lora", Georgia, serif;
+}
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--color-beige-light); }
+::-webkit-scrollbar-thumb { background: var(--color-terracotta); opacity: 0.4; border-radius: 99px; }
+
+.skeleton {
+  background: linear-gradient(90deg, #f5f0e8 25%, #ede5d8 50%, #f5f0e8 75%);
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite linear;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
